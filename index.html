@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Astha!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">A little something made just for you</div>
+    <h1>Happy Birthday,<br>Astha ♡</h1>
+    <p class="subtitle">To the person who makes ordinary days feel a little more special. I hope your day is as lovely as you are.</p>
+    <button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your surprise ↓</button>
+  </div>
+</header>
+
+<section id="letter">
+  <h2>A letter for you</h2>
+  <p class="lead">A few words from me, straight from the heart.</p>
+  <div class="card letter">Happy Birthday, Astha! ❤️
+
+I hope this year brings you endless happiness, beautiful memories, and everything you've been wishing for. Thank you for being yourself and for making so many moments brighter just by being in them.
+
+You deserve all the love, laughter, success, and little surprises life has to offer. Keep smiling, keep being amazing, and never forget how special you are to me.
+
+Have the happiest birthday. Here's to many more memories together. ♡
+
+With lots of love.</div>
+</section>
+
+<section>
+  <h2>Reasons you're special</h2>
+  <p class="lead">Just a few of the countless little things that make you, you.</p>
+  <div class="reasons">
+    <div class="reason"><span>♡</span>Your smile can brighten a day.</div>
+    <div class="reason"><span>✨</span>You make simple moments memorable.</div>
+    <div class="reason"><span>🌷</span>Your kindness means a lot.</div>
+    <div class="reason"><span>😊</span>You make me laugh.</div>
+    <div class="reason"><span>💗</span>You are wonderfully yourself.</div>
+    <div class="reason"><span>🌟</span>You inspire me to do better.</div>
+    <div class="reason"><span>🫶</span>Talking to you is a favourite part of my day.</div>
+    <div class="reason"><span>🎀</span>You make memories feel special.</div>
+    <div class="reason"><span>☀️</span>You bring warmth to ordinary days.</div>
+    <div class="reason"><span>💐</span>There is no one quite like you.</div>
+    <div class="reason"><span>🦋</span>You make me appreciate the little things.</div>
+    <div class="reason"><span>❤️</span>And simply because you're Astha.</div>
+  </div>
+</section>
+
+<section>
+  <h2>A little treasure hunt for you</h2>
+  <p class="lead">Follow the clues one by one, Astha. Each one will take you a little closer to your surprise. 💗</p>
+  <div class="hunt">
+    <div class="clue">
+      <span class="small">CLUE 01 · WHERE IT ALL BEGINS</span>
+      <h3 style="color:#bd5279;margin:10px 0">Our little daily escape 🎮</h3>
+      <p>There's a place we visit almost every day, where we chat, make plans, attack, defend, and somehow always find time for each other.</p>
+      <p><em>Your first task:</em> Open the game where we spend some of our favourite little moments together.</p>
+      <button class="btn" onclick="reveal(1)">Reveal a hint</button>
+      <p class="answer" id="a1">Hint: Look for the game that has become part of our everyday routine. You know exactly which one. 😉</p>
+    </div>
+    <div class="clue">
+      <span class="small">CLUE 02 · FIND THE RIGHT PLACE</span>
+      <h3 style="color:#bd5279;margin:10px 0">A very specific village 🏰</h3>
+      <p>Once you're there, don't get distracted by all the battles and buildings. I'm looking for one particular account.</p>
+      <p><em>Your second task:</em> Find the account whose Town Hall is blue and has reached level 12.</p>
+      <button class="btn" onclick="reveal(2)">Reveal a hint</button>
+      <p class="answer" id="a2">Hint: Blue is the colour to look for, and the number is the one after 11. Find that Town Hall 12 account. 💙</p>
+    </div>
+    <div class="clue">
+      <span class="small">CLUE 03 · THE FINAL DESTINATION</span>
+      <h3 style="color:#bd5279;margin:10px 0">Words waiting for you 💌</h3>
+      <p>You've made it this far, but your final surprise isn't inside the game. It's somewhere we've shared countless little conversations.</p>
+      <p><em>Your final task:</em> Now head over to the clan chat and see what's written there. Your final surprise is waiting for you. ❤️</p>
+      <button class="btn" onclick="reveal(3)">One last hint</button>
+      <p class="answer" id="a3">Hint: It's not a private message this time—check the clan chat. Read what's written there carefully. Happy hunting, birthday girl! 🎂</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Open when...</h2>
+  <p class="lead">Little notes for different kinds of days. Tap a card.</p>
+  <div class="note-grid">
+    <div class="note" onclick="this.classList.toggle('open')"><div class="front">💌<br><strong>Open when you miss me</strong></div><p>Sending you the biggest smile through this little screen. I hope we get to make another happy memory soon. ♡</p></div>
+    <div class="note" onclick="this.classList.toggle('open')"><div class="front">🌧️<br><strong>Open on a tough day</strong></div><p>Take things one step at a time. You are capable of more than you think, and brighter days are ahead.</p></div>
+    <div class="note" onclick="this.classList.toggle('open')"><div class="front">🌸<br><strong>Open when you need a smile</strong></div><p>Reminder: someone thinks you're pretty wonderful. Yes, this is your official daily reminder. 😊</p></div>
+  </div>
+</section>
+
+
+<section id="scratch-surprise">
+  <h2>A little something to scratch 💗</h2>
+  <p class="lead">Your birthday luck is in. Scratch the card to reveal your prize!</p>
+  <div class="scratch-wrap">
+    <div class="scratch-card" id="scratchCard">
+      <div class="scratch-prize">
+        <div style="font-size:30px">🎉💗🎉</div>
+        <div class="big">Congratulations!</div>
+        <p>You won me as a bf ❤️</p>
+      </div>
+      <canvas id="scratchCanvas" aria-label="Scratch this card to reveal your prize"></canvas>
+    </div>
+    <p class="scratch-instruction">SCRATCH TO WIN · USE YOUR FINGER OR MOUSE</p>
+  </div>
+</section>
+
+<section style="text-align:center">
+  <h2>One last thing...</h2>
+  <p class="lead">I saved one more birthday message for you.</p>
+  <button class="btn" onclick="document.getElementById('surprise').style.display='block';this.style.display='none'">Tap for your final surprise ♡</button>
+  <p id="surprise">I hope you always have reasons to smile, people who make you feel loved, and dreams that keep coming true. Happy Birthday, Astha! ❤️🎂</p>
+</section>
+
+<footer>
+  <div style="font-size:28px">♡</div>
+  <div class="small">MADE WITH LOVE · 10 DECEMBER</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
